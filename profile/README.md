@@ -29,7 +29,7 @@ Your full stack — designed, built, and looked after by [NomadicRogue](https://
 
 **Uplink** ([MorpheusAIs/Morpheus-Uplink](https://github.com/MorpheusAIs/Morpheus-Uplink)) — DevSecOps for the self-hosted Morpheus gateway that runs private inference from your own node.
 
-**Node Neo** ([nodeneo.ai](https://nodeneo.ai)) — ABSGrafx's showcase product. A consumer-grade client for the Morpheus network: cross-platform app (macOS shipping, iOS/iPadOS in beta), self-custody wallet, on-chain sessions, and an embedded native SDK; Flutter + Go (FFI); signed, notarized, and published via TestFlight.
+**Node Neo** ([nodeneo.ai](https://nodeneo.ai)) — ABSGrafx's showcase product. A consumer-grade client for the Morpheus network: cross-platform app on the App Store and Google Play, self-custody wallet, on-chain sessions, and an embedded native SDK; Flutter + Go (FFI); signed, notarized, and store-published.
 
 ## Contact
 
